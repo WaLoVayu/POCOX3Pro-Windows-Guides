@@ -26,7 +26,3 @@
 - [Reinstall instructions](en/reinstall.md)
 
 - [Uninstall instructions](en/uninstall.md)
-
-## Where to find us
-
-You can find us at [our Telegram group](https://t.me/project_aloha_issues) if you have any issues, just note that we don't help with installation!
